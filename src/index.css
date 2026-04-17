@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Light surfaces */
+  --color-cream: #f5f1ea;
+  --color-cream-light: #faf7f2;
+  --color-line: #e3ddd2;
+
+  /* Brand inks (from Kingsford brand) */
+  --color-ink: #1a1a1a;
+  --color-ink-soft: #2a2a2a;
+  --color-ink-muted: #4a4a4a;
+
+  /* Brand dark surface (matches business-card charcoal) */
+  --color-charcoal: #1f1f22;
+  --color-charcoal-deep: #141416;
+  --color-charcoal-soft: #2a2a2e;
+
+  /* Accents — warm gold for editorial flourishes,
+     navy from Kingsford Executive sub-brand */
+  --color-accent: #b89968;
+  --color-accent-soft: #8a6d3b;
+  --color-navy: #1c2b4a;
+  --color-navy-soft: #2a3a5c;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #faf7f2;
+  color: #1a1a1a;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
+}
+
+.italic-serif {
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+.section-divider {
+  border-top: 1px solid #e3ddd2;
+}
+
+/* --- Brand damask pattern (as seen on the dark business cards) --- */
+.damask-dark {
+  background-color: #1f1f22;
+  background-image:
+    radial-gradient(ellipse at top right, rgba(184, 153, 104, 0.08), transparent 55%),
+    radial-gradient(ellipse at bottom left, rgba(28, 43, 74, 0.18), transparent 60%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'><g fill='none' stroke='%23ffffff' stroke-opacity='0.035' stroke-width='1'><path d='M40 8 C50 18 50 30 40 40 C30 30 30 18 40 8 Z'/><path d='M40 40 C50 50 50 62 40 72 C30 62 30 50 40 40 Z'/><path d='M8 40 C18 30 30 30 40 40 C30 50 18 50 8 40 Z'/><path d='M40 40 C50 30 62 30 72 40 C62 50 50 50 40 40 Z'/><circle cx='40' cy='40' r='2'/></g></svg>");
+  background-repeat: no-repeat, no-repeat, repeat;
+}
+
+.damask-deep {
+  background-color: #141416;
+  background-image:
+    radial-gradient(ellipse at center, rgba(184, 153, 104, 0.05), transparent 70%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'><g fill='none' stroke='%23ffffff' stroke-opacity='0.025' stroke-width='1'><path d='M40 8 C50 18 50 30 40 40 C30 30 30 18 40 8 Z'/><path d='M40 40 C50 50 50 62 40 72 C30 62 30 50 40 40 Z'/><path d='M8 40 C18 30 30 30 40 40 C30 50 18 50 8 40 Z'/><path d='M40 40 C50 30 62 30 72 40 C62 50 50 50 40 40 Z'/></g></svg>");
+  background-repeat: no-repeat, repeat;
+}
+
+/* Subtle hairline gold under section eyebrows */
+.gold-rule::after {
+  content: "";
+  display: block;
+  width: 32px;
+  height: 1px;
+  background: var(--color-accent);
+  margin-top: 10px;
+}

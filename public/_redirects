@@ -1,0 +1,3 @@
+# Netlify / Cloudflare Pages — single-page app fallback
+# All paths fall back to index.html so client-side hash anchors work
+/*    /index.html   200
